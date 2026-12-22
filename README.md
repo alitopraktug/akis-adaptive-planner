@@ -1,25 +1,10 @@
-<div align="center">
+# Akış (Akis)
 
-# AKIS
+A planner that runs on your own computer and learns when your work actually gets done. It turns tasks and appointments into daily and weekly plans, and says why it placed each task where it did.
 
-### A local-first planner that learns when your work actually gets done
+![Today view with the timeline, planned focus time and notes, filled with demo data](docs/today.png)
 
-[![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-Planning_Workspace-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-Adaptive_Model-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
-[![SQLite](https://img.shields.io/badge/SQLite-Local_First-003B57?logo=sqlite&logoColor=white)](https://sqlite.org/)
-[![pytest](https://img.shields.io/badge/pytest-15_Tests-0A9EDC?logo=pytest&logoColor=white)](https://pytest.org/)
-[![License](https://img.shields.io/badge/License-MIT-315F59.svg)](LICENSE)
-
-Akis turns tasks, fixed commitments, and observed work habits into realistic daily and weekly plans. It protects important events, explains every placement, and keeps all personal data on the user's device.
-
-**Designed and built by [Ali Toprak Tuğtekin](https://github.com/alitopraktug) · ATT**
-
-</div>
-
----
-
-## Why Akis
+## Why
 
 Traditional planners treat every hour as equally productive and every estimate as accurate. Akis records what happened during real focus sessions and gradually learns:
 
@@ -44,8 +29,6 @@ The first schedule uses transparent rules. After enough completed sessions, a Ra
 | **Insights** | Explore productive hours, weekly progress, category reliability, and the personal model |
 | **Akis Coach** | Ask about specific days, workload, events, or the best day for a category |
 | **Settings** | Configure work boundaries and export local data |
-
-Primary views use a persistent sidebar instead of a crowded horizontal tab bar. The Today dashboard also provides direct shortcuts to planning, task capture, event capture, and Akis Coach.
 
 ## Planning Engine
 
@@ -112,16 +95,7 @@ akis-adaptive-planner/
 
 The scheduling, learning, assistant, analytics, and persistence layers are independent of Streamlit and can be tested or reused separately.
 
-## Technology
-
-- Python
-- Streamlit
-- SQLite
-- Pandas
-- NumPy
-- Scikit-learn
-- Plotly
-- Pytest
+**Built with:** Python, SQLite, scikit-learn, pandas, Streamlit, Plotly, pytest
 
 ## Installation
 
@@ -148,7 +122,7 @@ python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-Akis creates a deterministic demo workspace on first launch so the planning, event, analytics, and assistant views are immediately testable.
+On the first start, Akis fills itself with demo data, so every view can be tried right away. The learned profile in the screenshot comes from that data, not from a real user.
 
 ## Testing
 
@@ -170,13 +144,6 @@ The suite covers SQLite round trips, event persistence, data export, behavior le
 
 Released under the [MIT License](LICENSE).
 
-## Developer
+## Author
 
-**Ali Toprak Tuğtekin**
-
-Computer Engineer
-
-Building practical software at the intersection of machine learning, personal analytics, and thoughtful product design. Akis is designed, developed, and maintained under the **ATT** signature.
-
-- GitHub: [alitopraktug](https://github.com/alitopraktug)
-- LinkedIn: [Ali Toprak Tuğtekin](https://linkedin.com/in/ali-toprak-tuğtekin-b97b11341)
+[Ali Toprak Tuğtekin](https://github.com/alitopraktug), final-year Computer Engineering student
