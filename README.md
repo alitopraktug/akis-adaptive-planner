@@ -143,3 +143,7 @@ The suite covers SQLite round trips, event persistence, data export, behavior le
 ## License
 
 Released under the [MIT License](LICENSE).
+
+## Author
+
+[Ali Toprak Tuğtekin](https://github.com/alitopraktug), final-year Computer Engineering student
