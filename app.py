@@ -96,17 +96,6 @@ def _configure_page() -> None:
         .akis-side-status-label { color: #9FB0A7 !important; font-size: .66rem; letter-spacing: .1em; }
         .akis-side-status-value { color: #F8F4EB !important; font-size: 1.08rem; font-weight: 760; }
         .akis-side-status-detail { color: #9FB0A7 !important; font-size: .72rem; margin-top: .3rem; }
-        .akis-signature {
-            display: flex; align-items: center; gap: .75rem; margin-top: 1.6rem; padding-top: 1.25rem;
-            border-top: 1px solid rgba(248,244,235,.14);
-        }
-        .akis-monogram {
-            display: grid; place-items: center; width: 42px; height: 42px; flex: 0 0 42px;
-            border: 1px solid rgba(248,244,235,.32); border-radius: 50%; color: #F2A47F !important;
-            font-size: .78rem; font-weight: 800; letter-spacing: .08em;
-        }
-        .akis-signature-name { color: #F8F4EB !important; font-size: .84rem; font-weight: 700; line-height: 1.2; }
-        .akis-signature-role { color: #9FB0A7 !important; font-size: .68rem; letter-spacing: .06em; margin-top: .2rem; }
         .akis-header-top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
         .akis-kicker { color: var(--akis-accent); font-size: .72rem; font-weight: 760; letter-spacing: .14em; text-transform: uppercase; }
         .akis-live-chip {
@@ -166,7 +155,6 @@ def _configure_page() -> None:
             color: var(--akis-muted); font-size: .78rem;
         }
         .akis-footer-mark { color: var(--akis-ink); font-weight: 800; letter-spacing: .12em; }
-        .akis-footer-maker { color: var(--akis-ink); font-weight: 650; }
         .stTabs [data-baseweb="tab-list"] { gap: .12rem; border-bottom: 1px solid var(--akis-line); }
         .stTabs [data-baseweb="tab"] { height: 3rem; padding: 0 .75rem; color: var(--akis-muted); }
         .stTabs [aria-selected="true"] { color: var(--akis-accent) !important; font-weight: 700; }
@@ -268,18 +256,6 @@ def _sidebar(profile: BehaviorProfile, settings: UserSettings) -> str:
                 <span class="akis-side-status-value">{settings.day_start_hour:02d}:00–{settings.day_end_hour:02d}:00</span>
             </div>
             <div class="akis-side-status-detail">{settings.max_focus_minutes} min focus · {settings.break_minutes} min recovery</div>
-        </div>
-        """,
-        unsafe_allow_html=True,
-    )
-    st.sidebar.markdown(
-        """
-        <div class="akis-signature">
-            <div class="akis-monogram">ATT</div>
-            <div>
-                <div class="akis-signature-name">Ali Toprak Tuğtekin</div>
-                <div class="akis-signature-role">DESIGNED & BUILT BY ATT</div>
-            </div>
         </div>
         """,
         unsafe_allow_html=True,
@@ -1116,7 +1092,6 @@ def main() -> None:
         """
         <footer class="akis-footer">
             <span><span class="akis-footer-mark">AKIS</span> · Adaptive planning, grounded in real behavior.</span>
-            <span>Made by <span class="akis-footer-maker">Ali Toprak Tuğtekin</span> · ATT</span>
         </footer>
         """,
         unsafe_allow_html=True,
